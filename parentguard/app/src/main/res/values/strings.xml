@@ -5,7 +5,7 @@
 
     <string name="section_pairing">Hubungkan ke Dashboard Orang Tua</string>
     <string name="hint_server_url">URL Server ParentCare</string>
-    <string name="helper_server_url">URL server ParentCare (lokal: http://IP:8787 · cloud: https://your-app.railway.app)</string>
+    <string name="helper_server_url">URL server (lokal: http://IP:8790 · cloud: https://parentcare-api.onrender.com)</string>
     <string name="hint_pairing_code">Kode pairing dari dashboard orang tua</string>
     <string name="btn_pair">Pasangkan Perangkat</string>
     <string name="pair_success">Berhasil terhubung ke %1$s</string>
