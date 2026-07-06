@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ParentCare</string>
+    <string name="app_subtitle">Child App — pantauan aman untuk keluarga (Discord + Dashboard Orang Tua)</string>
+
+    <string name="section_pairing">Hubungkan ke Dashboard Orang Tua</string>
+    <string name="hint_server_url">URL Server ParentCare</string>
+    <string name="helper_server_url">URL server ParentCare (lokal: http://IP:8787 · cloud: https://your-app.railway.app)</string>
+    <string name="hint_pairing_code">Kode pairing dari dashboard orang tua</string>
+    <string name="btn_pair">Pasangkan Perangkat</string>
+    <string name="pair_success">Berhasil terhubung ke %1$s</string>
+    <string name="pair_failed">Gagal pairing: %1$s</string>
+    <string name="status_paired">✓ Terhubung — %1$s (%2$s)</string>
+    <string name="status_not_paired">Belum dipasangkan dengan dashboard orang tua</string>
+    <string name="btn_sos">🆘 Tombol Darurat SOS</string>
+    <string name="sos_sent">SOS terkirim ke orang tua &amp; Discord</string>
+    <string name="sos_failed">Gagal kirim SOS: %1$s</string>
+    <string name="switch_screen_time">Kirim laporan screen time</string>
+    <string name="btn_usage_stats">Izinkan Akses Screen Time</string>
+
+    <string name="hint_webhook">URL Webhook Discord (opsional)</string>
+    <string name="helper_webhook">Notifikasi juga dikirim ke Discord selain dashboard orang tua</string>
+    <string name="hint_device_label">Label perangkat (mis. HP Andi)</string>
+    <string name="hint_unlock_minutes">Durasi buka app setelah kode benar (menit)</string>
+    <string name="hint_gps_interval">Interval kirim GPS (detik, min 30)</string>
+
+    <string name="switch_monitoring">Aktifkan pemantauan notifikasi</string>
+    <string name="switch_big_text">Sertakan teks panjang notifikasi</string>
+    <string name="switch_removed">Kirim saat notifikasi dihapus</string>
+    <string name="switch_app_lock">Aktifkan kunci aplikasi</string>
+    <string name="switch_gps">Aktifkan pelacakan GPS realtime</string>
+
+    <string name="section_notifications">Notifikasi</string>
+    <string name="section_app_lock">Kunci Aplikasi</string>
+    <string name="section_gps">Pelacakan GPS</string>
+
+    <string name="btn_save">Simpan</string>
+    <string name="btn_test">Tes Webhook</string>
+    <string name="btn_notification_access">Buka Akses Notifikasi</string>
+    <string name="btn_battery">Nonaktifkan optimasi baterai</string>
+    <string name="btn_accessibility">Aktifkan Layanan Aksesibilitas</string>
+    <string name="btn_manage_apps">Kelola Aplikasi Terkunci</string>
+    <string name="btn_location_permission">Izinkan Lokasi (Selalu)</string>
+
+    <string name="setup_title">Pengaturan wajib</string>
+    <string name="saved">Pengaturan disimpan</string>
+    <string name="test_success">Webhook berhasil! Cek channel Discord Anda.</string>
+    <string name="test_failed">Gagal: %1$s</string>
+    <string name="error_webhook_empty">Masukkan URL webhook terlebih dahulu</string>
+    <string name="error_webhook_invalid">URL harus dimulai dengan https://discord.com/api/webhooks/</string>
+    <string name="battery_already">Optimasi baterai sudah dinonaktifkan</string>
+
+    <string name="status_listener_label">Akses notifikasi</string>
+    <string name="status_webhook_label">Webhook Discord</string>
+    <string name="status_accessibility_label">Layanan aksesibilitas (kunci app)</string>
+    <string name="status_location_label">Izin lokasi</string>
+    <string name="status_app_lock_label">Aplikasi terkunci</string>
+    <string name="status_ok">✓ Aktif</string>
+    <string name="status_need_setup">Belum dikonfigurasi</string>
+    <string name="status_active">Pemantauan berjalan</string>
+    <string name="status_inactive">Belum siap</string>
+    <string name="status_app_lock_count">%1$d aplikasi</string>
+
+    <string name="fg_title">ParentCare aktif</string>
+    <string name="fg_body">Memantau perangkat untuk keamanan anak</string>
+    <string name="fg_channel_name">Pemantauan ParentCare</string>
+    <string name="fg_channel_desc">Menjaga layanan pemantauan tetap berjalan di latar belakang</string>
+
+    <string name="gps_fg_title">Pelacakan GPS aktif</string>
+    <string name="gps_fg_body">Mengirim lokasi ke orang tua &amp; Discord</string>
+    <string name="gps_channel_name">GPS ParentCare</string>
+
+    <string name="accessibility_desc">ParentCare membutuhkan aksesibilitas untuk mendeteksi saat anak membuka aplikasi terkunci dan menampilkan layar kode buka.</string>
+
+    <string name="app_list_title">Aplikasi Terkunci</string>
+    <string name="app_list_search">Cari aplikasi…</string>
+    <string name="app_list_count">%1$d aplikasi dikunci</string>
+
+    <string name="lock_title">Aplikasi Terkunci</string>
+    <string name="lock_subtitle">%1$s membutuhkan kode dari orang tua. Kode dikirim ke Discord &amp; dashboard orang tua.</string>
+    <string name="lock_code_hint">Kode 6 digit</string>
+    <string name="lock_btn_unlock">Buka Aplikasi</string>
+    <string name="lock_btn_cancel">Kembali ke Beranda</string>
+    <string name="lock_resend">Kirim Ulang Kode</string>
+    <string name="lock_resend_wait">Tunggu %1$d detik</string>
+    <string name="lock_code_sent">Kode dikirim ke orang tua</string>
+    <string name="lock_code_send_failed">Gagal kirim kode: %1$s</string>
+    <string name="lock_code_short">Masukkan 6 digit kode</string>
+    <string name="lock_code_wrong">Kode salah atau kedaluwarsa</string>
+
+    <string name="disclaimer">ParentCare dirancang untuk orang tua memantau perangkat anak secara transparan. Notifikasi dikirim ke dashboard orang tua dan Discord. Anak dapat melihat aplikasi ini di perangkat mereka.</string>
+</resources>

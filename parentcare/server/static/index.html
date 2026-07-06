@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ParentCare — Dashboard Orang Tua</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="auth-view" class="view">
+    <div class="auth-card">
+      <h1>ParentCare</h1>
+      <p class="subtitle">Dashboard orang tua — pantau anak secara aman & transparan</p>
+      <div class="tabs">
+        <button id="tab-login" class="tab active">Masuk</button>
+        <button id="tab-register" class="tab">Daftar</button>
+      </div>
+      <form id="form-login" class="auth-form">
+        <input type="email" id="login-email" placeholder="Email" required />
+        <input type="password" id="login-password" placeholder="Password" required />
+        <button type="submit">Masuk</button>
+      </form>
+      <form id="form-register" class="auth-form hidden">
+        <input type="text" id="reg-name" placeholder="Nama lengkap" required />
+        <input type="email" id="reg-email" placeholder="Email" required />
+        <input type="password" id="reg-password" placeholder="Password (min 6)" required />
+        <button type="submit">Buat Akun</button>
+      </form>
+      <p id="auth-error" class="error hidden"></p>
+    </div>
+  </div>
+
+  <div id="dashboard-view" class="view hidden">
+    <header class="topbar">
+      <div>
+        <h1>ParentCare</h1>
+        <p id="parent-greeting"></p>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-add-child" class="btn-outline">+ Tambah Anak</button>
+        <button id="btn-logout" class="btn-text">Keluar</button>
+      </div>
+    </header>
+
+    <section id="pairing-panel" class="panel hidden">
+      <h2>Pasangkan HP Anak</h2>
+      <p>Kode pairing untuk <strong id="pair-child-name"></strong>:</p>
+      <div class="pair-code" id="pair-code">------</div>
+      <p class="hint">Masukkan kode ini di aplikasi ParentCare (Child) di HP anak. Berlaku 1 jam.</p>
+    </section>
+
+    <div class="grid">
+      <section class="panel devices-panel">
+        <h2>Perangkat Anak</h2>
+        <div id="devices-list"></div>
+      </section>
+
+      <section class="panel map-panel">
+        <h2>Lokasi GPS</h2>
+        <div id="map"></div>
+        <p id="map-meta" class="hint"></p>
+      </section>
+
+      <section class="panel notif-panel">
+        <h2>Notifikasi HP Anak</h2>
+        <div id="notifications-list" class="feed"></div>
+      </section>
+
+      <section class="panel alerts-panel">
+        <h2>Peringatan & SOS</h2>
+        <div id="alerts-list" class="feed"></div>
+      </section>
+
+      <section class="panel screentime-panel">
+        <h2>Screen Time Hari Ini</h2>
+        <div id="screentime-list"></div>
+      </section>
+
+      <section class="panel geofence-panel">
+        <h2>Zona Aman (Geofencing)</h2>
+        <form id="form-geofence" class="inline-form">
+          <select id="gf-child" required></select>
+          <input id="gf-name" placeholder="Nama zona (Rumah/Sekolah)" required />
+          <input id="gf-lat" type="number" step="any" placeholder="Latitude" required />
+          <input id="gf-lng" type="number" step="any" placeholder="Longitude" required />
+          <input id="gf-radius" type="number" value="200" placeholder="Radius (m)" />
+          <button type="submit">+ Tambah Zona</button>
+        </form>
+        <p class="hint">Klik peta untuk ambil koordinat, atau isi manual. Alert otomatis saat anak masuk/keluar zona.</p>
+        <div id="geofences-list"></div>
+      </section>
+
+      <section class="panel schedule-panel">
+        <h2>Jadwal Belajar & Tidur</h2>
+        <form id="form-schedule" class="inline-form">
+          <select id="sch-child" required></select>
+          <select id="sch-mode" required>
+            <option value="study">Mode Belajar</option>
+            <option value="sleep">Mode Tidur</option>
+          </select>
+          <input id="sch-days" value="1,2,3,4,5" placeholder="Hari (0=Minggu,1=Senin...)" />
+          <input id="sch-start" type="time" value="19:00" required />
+          <input id="sch-end" type="time" value="20:30" required />
+          <button type="submit">+ Tambah Jadwal</button>
+        </form>
+        <p class="hint">Mode Belajar: hanya app edukasi & telepon. Mode Tidur: hanya telepon darurat.</p>
+        <div id="schedules-list"></div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

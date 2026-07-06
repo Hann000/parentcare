@@ -1,0 +1,8 @@
+services:
+  parentcare:
+    build: .
+    ports:
+      - "8787:8080"
+    env_file:
+      - .env
+    restart: unless-stopped

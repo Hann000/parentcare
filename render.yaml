@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: parentcare-api
+    runtime: python
+    rootDir: parentcare/server
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DISCORD_WEBHOOK_URL
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.0"
